@@ -1,0 +1,361 @@
+/* General Body & Typography */
+body {
+    background-color: #F8F8F8; /* Soft off-white for a clean look */
+    font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; /* Modern, clean font stack */
+    color: #333; /* Darker text for readability */
+    line-height: 1.6;
+}
+
+/* Reusable Section Titles */
+.page-title {
+    text-align: center;
+    color: #233; /* My dark footer color */
+    font-size: 3em; /* Larger for main page titles */
+    margin-top: 50px; /* Space from header */
+    margin-bottom: 40px; /* Space below title */
+    padding-bottom: 15px;
+    border-bottom: 2px solid #4CAF50; /* Accent line using your green */
+    display: inline-block; /* Ensures border only extends under text */
+    width: auto; /* Adjust width to content */
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.section-title {
+    color: #233; /* Dark color for section headings */
+    font-size: 2.5em;
+    margin-bottom: 30px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #eee; /* Subtle underline */
+    display: inline-block; /* Makes border-bottom only as wide as text */
+}
+
+/* Navigation Bar Enhancements */
+.navbar-nav .nav-link {
+    font-weight: 500;
+    transition: color 0.3s ease-in-out;
+}
+
+    .navbar-nav .nav-link:hover {
+        color: #4CAF50 !important;
+    }
+
+    .navbar-nav .nav-link.active {
+        color: #4CAF50 !important;
+        font-weight: 700;
+        border-bottom: 2px solid #4CAF50;
+        padding-bottom: 3px;
+    }
+
+/* --- Homepage Specific Styles --- */
+
+/* Hero Section */
+.hero-section {
+    position: relative;
+    height: 550px; /* Adjusted height for visual impact */
+    background: url('/images/body treament.jpg') center center no-repeat; 
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    text-shadow: 0 3px 8px rgba(0,0,0,0.7); /* Stronger shadow for better readability */
+}
+
+.hero-content {
+    text-align: center;
+    max-width: 900px;
+    padding: 0 20px;
+}
+
+.hero-title {
+    font-size: 4em; /* Larger, more impactful title */
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.hero-subtitle {
+    font-size: 1.7em; /* Slightly larger subtitle */
+    margin-bottom: 40px;
+    font-weight: 300;
+}
+
+.hero-btn {
+    background-color: #4CAF50; /* The  green accent color */
+    border-color: #4CAF50;
+    font-size: 1.3em; /* Larger button */
+    padding: 14px 35px;
+    border-radius: 50px;
+    margin: 0 15px;
+    transition: background-color 0.3s ease, border-color 0.3s ease, transform 0.2s ease;
+}
+
+    .hero-btn:hover {
+        background-color: #3e8e41;
+        border-color: #3e8e41;
+        transform: translateY(-2px); /* Subtle lift effect */
+    }
+
+.hero-btn-secondary {
+    border: 2px solid #4CAF50;
+    color: #4CAF50;
+    background-color: transparent;
+    font-size: 1.3em;
+    padding: 14px 35px;
+    border-radius: 50px;
+    margin: 0 15px;
+    transition: background-color 0.3s ease, color 0.3s ease, transform 0.2s ease;
+}
+
+    .hero-btn-secondary:hover {
+        background-color: #4CAF50;
+        color: #fff;
+        transform: translateY(-2px);
+    }
+
+/* Welcome Section */
+.welcome-section {
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+    .welcome-section p {
+        font-size: 1.1em;
+        line-height: 1.7;
+        color: #666;
+        margin-bottom: 1.2em; /* Spacing between paragraphs */
+    }
+
+    .welcome-section .lead {
+        font-size: 1.3em;
+        font-weight: 300;
+        color: #333;
+        margin-bottom: 1.5em;
+    }
+
+.read-more-link {
+    color: #4CAF50;
+    font-weight: 500;
+    text-decoration: none;
+    margin-top: 30px;
+    display: inline-block;
+    font-size: 1.1em;
+}
+
+    .read-more-link:hover {
+        text-decoration: underline;
+    }
+
+/* Featured Services Section */
+.featured-services-section {
+    background-color: #FDFDFD;
+    padding: 60px 0;
+    border-top: 1px solid #eee;
+}
+
+.service-preview-card {
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+    .service-preview-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+    }
+
+    .service-preview-card img {
+        max-width: 100%;
+        height: auto;
+        object-fit: cover; /* Ensures images cover the area without distortion */
+    }
+
+    .service-preview-card h3 {
+        color: #333;
+        font-size: 1.5em;
+        margin-top: 15px;
+        margin-bottom: 10px;
+    }
+
+    .service-preview-card p {
+        color: #777;
+        font-size: 0.95em;
+        flex-grow: 1;
+    }
+
+    .service-preview-card .btn {
+        margin-top: 15px;
+        border-radius: 20px;
+        color: #4CAF50;
+        border-color: #4CAF50;
+    }
+
+        .service-preview-card .btn:hover {
+            background-color: #4CAF50;
+            color: #fff;
+        }
+
+
+/* --- Services Page Specific Styles --- */
+
+.services-container {
+    padding-top: 30px;
+    padding-bottom: 50px;
+}
+
+.service-category-column {
+    margin-bottom: 40px; /* Increased space between categories */
+    padding: 20px;
+    /* Optional card styling for each category: */
+    /* background-color: #fff; */
+    /* border-radius: 10px; */
+    /* box-shadow: 0 3px 10px rgba(0,0,0,0.06); */
+    /* transition: transform 0.3s ease; */
+}
+
+/* .service-category-column:hover {
+    transform: translateY(-3px);
+} */
+
+.service-category-title {
+    color: #233;
+    font-size: 1.9em; /* Slightly larger heading for categories */
+    margin-bottom: 20px;
+    border-bottom: 2px solid #4CAF50;
+    padding-bottom: 10px;
+    text-align: left;
+    font-weight: 600; /* Make category titles a bit bolder */
+}
+
+.service-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+    .service-list li {
+        margin-bottom: 18px; /* More space between individual service items */
+        line-height: 1.7; /* Better readability */
+        color: #555;
+        display: flex; /* Use flexbox for better alignment of strong and description */
+        align-items: baseline; /* Aligns text neatly */
+    }
+
+        .service-list li strong {
+            color: #333;
+            margin-right: 8px; /* Space between strong and description */
+            min-width: 120px; /* Gives a consistent starting point for descriptions (adjust as needed) */
+            flex-shrink: 0; /* Prevents strong text from shrinking */
+        }
+
+/* --- Contact Page Specific Styles --- */
+.contact-link {
+    color: #4CAF50;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+    .contact-link:hover {
+        text-decoration: underline;
+    }
+
+.social-links a {
+    color: #4CAF50; 
+    margin-right: 20px;
+    font-size: 1.3em;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+    .social-links a:hover {
+        color: #3e8e41; /* Darker green on hover */
+    }
+
+.map-container {
+    border: 1px solid #ddd;
+    overflow: hidden;
+    border-radius: 8px; /* Slightly rounded corners for the map */
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05); /* Subtle shadow for depth */
+}
+
+/* --- Footer Specific Styles  --- */
+footer.border-top { /* My first footer (Bootstrap default) */
+    background-color: #fff; /* White background for separation */
+    padding: 20px 0;
+    border-top: 1px solid #eee; /* Light border */
+    text-align: center;
+    color: #777;
+}
+
+    footer.border-top a {
+        color: #4CAF50;
+        text-decoration: none;
+    }
+
+        footer.border-top a:hover {
+            text-decoration: underline;
+        }
+
+footer[style="background:#233 ; color:#fff; text-align:center; padding:20px 10px; margin-top:50px;"] {
+    
+    background: #233; /* Dark grey */
+    color: #fff;
+    text-align: center;
+    padding: 25px 10px; /* Slightly more padding */
+    margin-top: 50px; /* Space from content above */
+    font-size: 0.95em;
+}
+
+    footer[style="background:#233 ; color:#fff; text-align:center; padding:20px 10px; margin-top:50px;"] a {
+        color: #4CAF50;
+        text-decoration: none;
+        transition: color 0.3s ease;
+    }
+
+        footer[style="background:#233 ; color:#fff; text-align:center; padding:20px 10px; margin-top:50px;"] a:hover {
+            color: #6bd16e; /* Lighter green on hover for contrast */
+            text-decoration: underline;
+        }
+
+    footer[style="background:#233 ; color:#fff; text-align:center; padding:20px 10px; margin-top:50px;"] p:last-child {
+        /* Targeting the "Rooted in Wellness" paragraph */
+        margin-top: 10px;
+        font-style: italic;
+        color: #bbb; 
+    }
+
+/* --- Utility/Responsive Adjustments --- */
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 2.5em;
+    }
+
+    .hero-subtitle {
+        font-size: 1.2em;
+    }
+
+    .hero-btn, .hero-btn-secondary {
+        font-size: 1em;
+        padding: 10px 20px;
+        margin: 0 5px; 
+    }
+
+    .page-title, .section-title {
+        font-size: 2em;
+    }
+
+    .service-category-title {
+        font-size: 1.6em;
+    }
+
+    .service-list li strong {
+        min-width: unset; /* Remove min-width on small screens */
+        margin-bottom: 5px; /* Add margin to stack if description wraps */
+        display: block; /* Make it stack above description */
+    }

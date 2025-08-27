@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PureEssence Spa", "PureEssence Spa\PureEssence Spa.csproj", "{D499E0F6-6867-48A2-9AD7-AA0092A551B8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D499E0F6-6867-48A2-9AD7-AA0092A551B8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D499E0F6-6867-48A2-9AD7-AA0092A551B8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D499E0F6-6867-48A2-9AD7-AA0092A551B8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D499E0F6-6867-48A2-9AD7-AA0092A551B8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3FB5F49B-0E20-415E-B2A1-73C38D64C636}
+	EndGlobalSection
+EndGlobal

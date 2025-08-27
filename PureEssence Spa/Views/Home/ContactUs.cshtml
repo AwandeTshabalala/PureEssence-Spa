@@ -1,0 +1,98 @@
+﻿@{
+    ViewData["Title"] = "Contact Us";
+}
+
+<h1 class="page-title">Contact Pure Essence Spa</h1>
+
+<div class="row">
+    <div class="col-md-6">
+        <h2>Get in Touch</h2>
+        <p>We'd love to hear from you! Please reach out with any questions, to book an appointment, or for more information about our services.</p>
+
+        <h3>Our Details:</h3>
+        <p>
+            <strong>Phone:</strong> <a href="tel:+27123456789" class="contact-link">+27 12 345 6789</a><br />
+            <strong>Email:</strong> <a href="mailto:info@pureessencespa.com" class="contact-link">info@pureessencespa.com</a><br />
+            <strong>Address:</strong> 123 Tranquil Lane, Durban Central, Durban, KwaZulu-Natal, 4001<br />
+        </p>
+
+        <h3>Operating Hours:</h3>
+        <ul>
+            <li>Monday - Friday: 9:00 AM - 7:00 PM</li>
+            <li>Saturday: 10:00 AM - 5:00 PM</li>
+            <li>Sunday: Closed</li>
+        </ul>
+
+        <h3>Follow Us:</h3>
+        <div class="social-links">
+            <a href="https://www.facebook.com/pureessencespa" target="_blank" class="social-icon">Facebook</a> |
+            <a href="https://www.instagram.com/pureessencespa" target="_blank" class="social-icon">Instagram</a>
+        </div>
+    </div>
+
+    <div class="col-md-6">
+        <h2>Send Us a Message</h2>
+        <form asp-controller="Home" asp-action="SendMessage" method="post">
+            <div class="mb-3">
+                <label for="name" class="form-label">Name</label>
+                <input type="text" class="form-control" id="name" name="name" required>
+            </div>
+            <div class="mb-3">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" class="form-control" id="email" name="email" required>
+            </div>
+            <div class="mb-3">
+                <label for="phone" class="form-label">Phone (Optional)</label>
+                <input type="tel" class="form-control" id="phone" name="phone">
+            </div>
+            <div class="mb-3">
+                <label for="subject" class="form-label">Subject (Optional)</label>
+                <input type="text" class="form-control" id="subject" name="subject">
+            </div>
+            <div class="mb-3">
+                <label for="message" class="form-label">Your Message</label>
+                <textarea class="form-control" id="message" name="message" rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+    </div>
+</div>
+
+<hr class="my-5">
+
+<h2>Find Us</h2>
+<div class="map-container" style="height: 400px; width: 100%;">
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12345.6789!2d31.0256!3d-29.8587!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1ef7b8ab6a1f3cf7%3A0x6335191a32a67e0!2sDurban%20Central!5e0!3m2!1sen!2sza!4v1678888888888!5m2!1sen!2sza"
+            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</div>
+
+@section Scripts {
+}
+
+<style>
+    
+    .contact-link {
+        color: #4CAF50; 
+        text-decoration: none;
+    }
+
+        .contact-link:hover {
+            text-decoration: underline;
+        }
+
+    .social-icon {
+        color: #4CAF50; 
+        margin-right: 15px;
+        font-size: 1.1em;
+        text-decoration: none;
+    }
+
+        .social-icon:hover {
+            opacity: 0.8;
+        }
+
+    .map-container {
+        border: 1px solid #ddd; /* Subtle border for the map */
+        overflow: hidden; /* Ensures iframe fits */
+    }
+</style>

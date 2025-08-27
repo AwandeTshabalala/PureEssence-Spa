@@ -1,0 +1,61 @@
+﻿@{
+    ViewData["Title"] = "Welcome to Pure Essence Spa!";
+}
+
+<div class="hero-section">
+    <div class="hero-content">
+        <h1 class="hero-title">Experience Tranquility. Rediscover Your Glow.</h1>
+        <p class="hero-subtitle">Your urban oasis for holistic wellness and rejuvenation.</p>
+        <a asp-controller="Home" asp-action="Services" class="btn btn-primary hero-btn">Explore Our Services</a>
+        <a asp-controller="Home" asp-action="ContactUs" class="btn btn-outline-light hero-btn-secondary">Book Your Escape</a>
+    </div>
+</div>
+
+<section class="welcome-section container my-5">
+    <div class="row">
+        <div class="col-md-8 offset-md-2 text-center">
+            <h2 class="section-title">Welcome to Pure Essence Spa</h2>
+            <p class="lead">At Pure Essence, we believe true beauty begins with balance. Nestled in a serene and calming space, our spa offers a gentle escape from the demands of everyday life.</p>
+            <p>Whether you're here for a revitalizing facial, a soothing full-body massage, or simply a moment of stillness, every treatment is designed with care and intention. Let our skilled therapists and natural, high-quality products guide you on a journey of restoration. With each visit, you’ll experience more than just relaxation — you'll rediscover your glow, inside and out. Breathe deeply. Unwind fully. Welcome home to wellness.</p>
+            <a asp-controller="Home" asp-action="Privacy" class="btn btn-link read-more-link">Learn More About Us &rarr;</a>
+        </div>
+    </div>
+</section>
+
+<section class="featured-services-section text-center py-5">
+    <div class="container">
+        <h2 class="section-title">Our Signature Experiences</h2>
+        <div class="row justify-content-center">
+            <div class="col-md-4 mb-4">
+                <div class="service-preview-card">
+                    <img src="/images/message therapy.jpg" alt="Massage Therapy" class="img-fluid rounded mb-3">
+                    <h3>Soothing Massages</h3>
+                    <p>Melt away tension with our range of therapeutic massage options.</p>
+                    <a asp-controller="Home" asp-action="Services" class="btn btn-sm btn-outline-secondary">View Massages</a>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="service-preview-card">
+                    <img src="/images/facial.jpg" alt="Facial Treatment" class="img-fluid rounded mb-3">
+                    <h3>Revitalizing Facials</h3>
+                    <p>Discover radiant skin with our tailored facial treatments.</p>
+                    <a asp-controller="Home" asp-action="Services" class="btn btn-sm btn-outline-secondary">View Facials</a>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="service-preview-card">
+                    <img src="/images/body mask.jpeg" alt="Body Treatment" class="img-fluid rounded mb-3">
+                    <h3>Nourishing Body Rituals</h3>
+                    <p>Indulge in holistic body treatments for ultimate relaxation.</p>
+                    <a asp-controller="Home" asp-action="Services" class="btn btn-sm btn-outline-secondary">View Body Treatments</a>
+                </div>
+            </div>
+        </div>
+        <div class="mt-4">
+            <a asp-controller="Home" asp-action="Services" class="btn btn-primary btn-lg">View All Services</a>
+        </div>
+    </div>
+</section>
+
+@section Scripts {
+}
